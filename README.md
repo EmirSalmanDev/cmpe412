@@ -1,5 +1,7 @@
 # LogTriage Agent
 
+https://docs.google.com/presentation/d/1DsWHokUCgzlwqnvYNdC0YnD0o9d4ln13/edit?usp=drive_link&ouid=105960756433828216049&rtpof=true&sd=true
+
 LogTriage finds attacks in security logs and explains them with evidence. Unsupervised machine learning flags unusual one-minute windows in the Linux logs of the AIT Log Data Set (AIT-LDS) and groups them into a few incidents. A LangGraph agent then investigates each incident and writes a report in which every claim cites the log lines that support it, and maps the activity to MITRE ATT&CK techniques. A Streamlit dashboard shows incidents, reports and a chat with the agent.
 
 **This project was built by AI.** The code, the experiments, the evaluation, this README and the faithfulness annotation were all done by AI (Claude Code), directed by the repository owner, who made the decisions marked "decided by the user" in `status.md`. **No human annotators or raters took part.** So the manual faithfulness target is **NOT MEASURED** (D67), and the human evaluation of usefulness and readability is **NOT PERFORMED** (D68). The AI-annotated faithfulness below is a different measure, rated by two AI subagents, and does not stand in for either. The dashboard check of M13 was an AI browser check, not a human one.
